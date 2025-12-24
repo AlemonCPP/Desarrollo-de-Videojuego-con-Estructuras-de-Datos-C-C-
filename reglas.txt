@@ -1,0 +1,27 @@
+	Maraton Mexicano
+	
+
+	El juego es de dos jugadores donde tendran que contestar todas las preguntas acerca de La mitologia Mexicana
+	el primer jugador en obtener la mayor cantidad de puntos gana no importa que haya llegado primero a la meta
+
+	Reglas
+
+	Modo Normal:
+	1.- se contestara una pregunta por turno
+	2.- cada vez que contestes una pregunta bien se te sumaran 10 puntos
+	3.- si te equivocas en la pregunta cede el turno al siguiente jugador y tambien cambia la pregunta
+	4.- cada vez que te equivocas acomulas strikes
+	5.- si llegas a 3 strikes se te restaran 10 puntos y se reiniciaran tus strikes
+	6.- el juego termina cuando cualquiera de los dos jugadores llegue a la meta
+	
+	Modo Dificil: 
+	1.- se contestara una pregunta por turno
+	2.- cada vez que contestes una pregunta bien se te sumaran 10 puntos
+	3.- si te equivocas en la pregunta cede el turno al siguiente jugador y tambien cambia la pregunta
+	4.- cada vez que te equivocas acomulas strikes
+	5.- si llegas a 3 strikes automaticamente el jugador anterior te roba todos los puntos
+	6.- Cada 5 preguntas hay una pregunta Bonus
+	7.-La pregunta bonus si la contestas bien te da la mitad de tus puntos mas tus puntos actuales
+	8.-La pregunta Bonus tambien te reiniciara los strikes a 0
+	9.- el juego termina cuando cualquiera de los dos jugadores llegue a la meta
+	
